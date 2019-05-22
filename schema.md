@@ -59,6 +59,7 @@
 
 * index on `account_id`
 * index on `video_id`
+* index on `[:account_id, :video_id], unique: true`
 
 ## **`genre`**
 
