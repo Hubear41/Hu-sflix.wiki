@@ -27,17 +27,17 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 
 ### 7. Production README (06/06/19, 0.5 days)
 
-### Bonus 1. Rating (06/04/19, 1 day)
-* Users can rate a video with 1 through 5 stars 
-
-### Bonus 2. Recommendations (06/06/19, 2 day)
-* Users/accounts have a recommended video list based on most watched genres
-
-### Bonus 3. Profile and Accounts (06/04/19, 1 day)
+### Bonus 1. Profile and Accounts (06/03/19, 1 day)
 * Users can have multiple accounts (limit 2)
 * Accounts have separate MyLists, recommendations, and star ratings
 
-### Bonus 4. Notifications and Recently Added (06/06/19, 1day)
+### Bonus 2. Recommendations (06/05/19, 2 day)
+* Users/accounts have a recommended video list based on most watched genres
+
+### Bonus 3. Rating (06/05/19, 1 day)
+* Users can rate a video with 1 through 5 stars 
+
+### Bonus 4. Notifications and Recently Added (06/06/19, 1 day)
 * Recently Added shows the most recent videos
 * Notifications inform users about new videos
 * Notifications have a badge that shows how many notifications haven't been checked
