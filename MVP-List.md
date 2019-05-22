@@ -1,0 +1,43 @@
+# MVP List
+
+Hu'sflix, a Netflix clone, is an internet service that provides streaming movies and television episodes
+
+### 1. Hosting on Heroku (05/28/19)
+
+### 2. New account creation, login, and guest/demo login (05/29/19, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating My List && accounts)
+
+### 3. Display Videos (05/31/19, 2 days)
+* Users can view videos 
+* Videos can play with minimal noticeable buffering
+* Videos in a series will autoplay the following video after a timer
+* Videos can play a preview video on hover
+
+### 4. Genres (06/01/19, 1 day)
+* Videos can have many genre tags
+
+### 5. Search  (06/02/19, 1 day) 
+* Users can search for videos using text.
+
+### 6. MyList  (06/03/19, 1 day)
+* Users can create, update, and delete MyList that contains videos
+* Users can view videos from MyList
+
+### 7. Production README (06/06/19, 0.5 days)
+
+### Bonus 1. Rating (06/04/19, 1 day)
+* Users can rate a video with 1 through 5 stars 
+
+### Bonus 2. Recommendations (06/06/19, 2 day)
+* Users/accounts have a recommended video list based on most watched genres
+
+### Bonus 3. Profile and Accounts (06/04/19, 1 day)
+* Users can have multiple accounts (limit 2)
+* Accounts have separate MyLists, recommendations, and star ratings
+
+### Bonus 4. Notifications and Recently Added (06/06/19, 1day)
+* Recently Added shows the most recent videos
+* Notifications inform users about new videos
+* Notifications have a badge that shows how many notifications haven't been checked
