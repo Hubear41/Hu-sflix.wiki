@@ -71,15 +71,29 @@
 
 * `name` is `unique: true`
 
-## **`genre_recommendations`**
+## **`recommened_genres`**
 
 |column name |data type | details |
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`genre_id`| integer |not null, indexed |
-|`account_id` | integer | not null, indexed
+|`account_id` | integer | not null, indexed |
+| `num_views` | integer |not null|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
 * index on `genre_id`
 * index on `account_id`
+
+## **`video_genres`**
+
+|column name |data type | details |
+|:---|:---:|:---|
+|`id`| integer | not null, primary key|
+|`genre_id` | integer |not null, indexed |
+|`video_id` |integer |not null, indexed|
+| `created_at` | datetime | not null |
+| `modified_at` | datetime |not null |
+
+* index on `genre_id`
+* index on `video_id`
