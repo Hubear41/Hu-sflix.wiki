@@ -172,15 +172,28 @@
 * index on `genre_id`
 * index on `account_id`
 
-## **`video_genres`**
+## **`movie_genres`**
 
 |column name |data type | details |
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`genre_id` | integer |not null, indexed |
-|`video_id` |integer |not null, indexed|
+|`movie_id` |integer |not null, indexed|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
 * index on `genre_id`
-* index on `video_id`
+* index on `movie_id`
+
+## **`series_genres`**
+
+|column name |data type | details |
+|:---|:---:|:---|
+|`id`| integer | not null, primary key|
+|`genre_id` | integer |not null, indexed |
+|`series_id` |integer |not null, indexed|
+| `created_at` | datetime | not null |
+| `modified_at` | datetime |not null |
+
+* index on `genre_id`
+* index on `series_id`
