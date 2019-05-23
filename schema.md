@@ -46,6 +46,7 @@
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`video_url`| string | not null, unique |
+|`poster_url`|string| |
 |`maturity rating` |string|  |
 |`trailer_id`| integer |indexed, unique |
 |`type`| string | not null |
