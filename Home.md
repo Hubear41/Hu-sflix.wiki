@@ -8,4 +8,4 @@ Live Page
 * [Schema](https://github.com/Hubear41/Hu-sflix/wiki/schema)
 * [Sample State](https://github.com/Hubear41/Hu-sflix/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/Hubear41/Hu-sflix/wiki/frontend-routes)
-* Backend routes
+* [Backend routes](https://github.com/Hubear41/Hu-sflix/wiki/backend-routes)
