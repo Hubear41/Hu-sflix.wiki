@@ -5,7 +5,6 @@
 | column name  | data type   | details   |
 |:---|:---:|:---|
 | `id` | integer  | not null, primary key   | 
-|  `username` | string   | not null, indexed, unique   |
 | `email`  | string   | not null, indexed, unique  |
 |`password_digest`| string | not null |
 |` session_token` | string | not null|
@@ -16,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## **`accounts`**
+## **`profiles`**
 
 |column name |data type | details |
 |:---|:---:|:---|
@@ -27,6 +26,19 @@
 
 * index on `user_id`
 
+## **`mylist_videos`**
+
+|column name| data type| details|
+|:---|:---:|:---|
+|`id`|integer|not null, primary key|
+|`profile_id`| integer| not null, indexed|
+|`video_id`|integer|not null, indexed|
+| `created_at` | datetime | not null |
+| `modified_at` | datetime |not null |
+
+* index on `profile_id`
+* index on `video_id`
+
 ## **`videos`**
 
 |column name |data type | details |
@@ -34,9 +46,11 @@
 |`id`| integer | not null, primary key|
 |`video_url`| string | not null, unique |
 |`maturity rating` |string|  |
-|`trailer_id`| integer | not null, indexed, unique |
+|`trailer_id`| integer |indexed, unique |
 |`type`| string | not null |
-|`description` | string | not null | 
+|`last_timestamp`|string| not null|
+|`title`|string|not null|
+|`description` | string | | 
 |`director`| string |  |
 |`year` | integer | |
 | `created_at` | datetime | not null |
@@ -51,7 +65,7 @@
 |column name |data type | details |
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
-|`account_id`| integer | not null, indexed |
+|`profile_id`| integer | not null, indexed |
 |`video_id` | integer | not null, indexed |
 |`rating` | integer | not null |
 | `created_at` | datetime | not null |
