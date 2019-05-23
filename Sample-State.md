@@ -25,6 +25,7 @@
         userId: 1,   
         myListVideoIds: [10, 21], 
         recommendedGenreIds: [22, 30],  
+        currentlyWatching: [],
         image_url: "assest/images/default_1.png" 
       },
       13: {
@@ -33,6 +34,7 @@
         userId: 1, 
         MyListVideoIds: [10],
         recommendedGenreIds: [22, 8],  
+        currentlyWatching: [30],
         image_url: "assest/images/default_2.png" 
       }
       2: {
@@ -41,6 +43,7 @@
         userId: 2, 
         myListVideoIds: [10, 20],
         recommendedGenreIds: [23],  
+        currentlyWatching: [22],
         image_url: "assest/images/default_4.png" 
       }
       4: {
@@ -49,6 +52,7 @@
         userId: 3, 
         myListVideoIds: [],
         recommendedGenreIds: [22, 30, 8, 13],
+        currentlyWatching: [],
         image_url: "https://imgur.com/gallery/0OQpwYk"
       }
       15: {
@@ -56,68 +60,84 @@
         username: "roomates",
         userId: 3, 
         myListVideoIds: [20, 21],
-        recommendedGenreIds: [21, 30, 22], 
+        recommendedGenreIds: [30], 
+        currentlyWatching: [23]
         image_url: "assest/images/default_3.png" 
       },
     },
     videos: {
       10: {
         id: 10,
+        series_id: null,
+        movie_id: null,
         video_url: "https://Zimeo.com/14409336",
         trailer_id: 11,
         type: "movie",
-        last_timestamp: "02:10:23",
-        director: "Nelicia Low',
+        runtime: "00:10:20",
+      },
+      11: {
+        id: 11,
+        series_id: null,
+        movie_id: 20,
+        video_url: "https://vimeo.com/150537147",
+        trailer_id: null,
+        type: "movie",
+        runtime: "00:02:20"
+      },
+      20: {
+        id: 20
+        series_id: 11,
+        movie_id: null,
+        video_url: "https://www.youtube.com/watch?v=pPkfq-Sasps&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=1",
+        runtime: "00:08:34"
+      },
+      21: {
+        id: 21,
+        series_id: 11,
+        movie_id: null,
+        video_url: "https://www.youtube.com/watch?v=c9s4Bv25cww&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=2",
+        trailer_id: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
+        runtime: "00:10:34"
+      },
+
+      30: {
+        id: 30,
+        series_id: null,
+        movie_id: null,
+        video_url: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
+        trailer_id: 11,
+        type: "movie",
+        runtime: "00:10:20",
+      }
+    },
+    movies: {
+      20: {
+        id: 20,
+        trailer_id: 11,
+        title: "Freeze"
+        director: "Nelicia Low",
         description: "We all do terrible things when we think that no one is watching. When her distant husband cannot give her the love she desires, the lonely and insecure Hui will do anything to feel loved. Caught in an unusual love triangle with her autistic brother, Hui has found a constant source of comfort."
         year: 2016,
         averageRating: 5.0,
         genreIds: [30, 11, 23],
-
+        totalViewCount: 1003,
       },
+    series: {
       11: {
         id: 11,
-        video_url: "https://vimeo.com/150537147",
-        trailer_id: null,
-        type: "movie",
-        last_timestamp: "00:00:00",
-        title: "freeze_trailer",
-        director: null,
-        description: null,
-        year: null,
-        averageRating: null,
-        genreIds: [],
-
-      },
-      20: {
-        id: 20
-        video_url: "https://www.youtube.com/watch?v=pPkfq-Sasps&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=1",
-        trailer_id: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
+        title: "Sun and the Art of Dating",
+        trailer_id: 30,
         type: "show",
         last_timestamp: "08:32:05",
-        title: "Sun and the Art of Dating episode 1",
         director: "Mochi Productions',
         description: "Sun does his homework. "
         year: 2012,
         averageRating: 3.0
-        nextShowId: 21,
         genreIds: [13, 8, 23],
-
-      },
-      21: {
-        id: 21,
-        video_url: "https://www.youtube.com/watch?v=c9s4Bv25cww&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=2",
-        trailer_id: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
-        type: "show",
-        last_timestamp: "00:00:00",
-        title: "Sun and the Art of Dating episode 2",
-        director: "Mochi Productions',
-        description: "Sun goes home."
-        year: 2012,
-        averageRating: 4.5
-        nextShowId: null,
-        genreIds: [13, 8, 22],
-      },
-    },
+        episodeTitles: ["ep 1", "ep 2"]
+        totalViewCount: 394120,
+      }
+    }
     genres: {
       8: {
         id: 8,
