@@ -7,5 +7,5 @@ Live Page
 * [MVP List](https://github.com/Hubear41/Hu-sflix/wiki/MVP-List)
 * [Schema](https://github.com/Hubear41/Hu-sflix/wiki/schema)
 * [Sample State](https://github.com/Hubear41/Hu-sflix/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/Hubear41/Hu-sflix/wiki/frontend-routes)
 * Backend routes
