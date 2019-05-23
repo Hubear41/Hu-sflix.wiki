@@ -5,17 +5,17 @@
       1: {
         id: 1,
         username: "bobswraith@hotmail.com",
-        accountIds: [11, 13],
+        profileIds: [11, 13],
       },
       2: {
         id: 2,
         body: "kurl0xic@aol.com",
-        accountIds: [2]
+        profileIds: [2]
       },
       3: {
         id: 3,
         email: "hellorolo@ymail.com",
-        accountIds: [4, 15]
+        profileIds: [4, 15]
       }
     },
     profiles: {
@@ -26,7 +26,7 @@
         myListVideoIds: [10, 21], 
         recommendedGenreIds: [22, 30],  
         currentlyWatching: [],
-        image_url: "assest/images/default_1.png" 
+        image_id: 1, 
       },
       13: {
         id: 13,
@@ -35,7 +35,7 @@
         MyListVideoIds: [10],
         recommendedGenreIds: [22, 8],  
         currentlyWatching: [30],
-        image_url: "assest/images/default_2.png" 
+        image_id: 2,
       }
       2: {
         id: 2,
@@ -44,7 +44,7 @@
         myListVideoIds: [10, 20],
         recommendedGenreIds: [23],  
         currentlyWatching: [22],
-        image_url: "assest/images/default_4.png" 
+        image_id: 4, 
       }
       4: {
         id: 4,
@@ -53,7 +53,7 @@
         myListVideoIds: [],
         recommendedGenreIds: [22, 30, 8, 13],
         currentlyWatching: [],
-        image_url: "https://imgur.com/gallery/0OQpwYk"
+        image_id: 2,
       }
       15: {
         id: 4,
@@ -62,7 +62,7 @@
         myListVideoIds: [20, 21],
         recommendedGenreIds: [30], 
         currentlyWatching: [23]
-        image_url: "assest/images/default_3.png" 
+        image_id: 3,
       },
     },
     videos: {
@@ -171,6 +171,6 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 3 }
+  session: { currentUserId: 3, currentProfileId: 2 }
 }
 ```
