@@ -24,7 +24,8 @@
         name: "dad",
         userId: 1,   
         myListVideoIds: [10, 21], 
-        recommendedGenreIds: [22, 30],   
+        recommendedGenreIds: [22, 30],  
+        image_url: "assest/images/default_1.png" 
       },
       13: {
         id: 13,
@@ -32,6 +33,7 @@
         userId: 1, 
         MyListVideoIds: [10],
         recommendedGenreIds: [22, 8],  
+        image_url: "assest/images/default_2.png" 
       }
       2: {
         id: 2,
@@ -39,6 +41,7 @@
         userId: 2, 
         myListVideoIds: [10, 20],
         recommendedGenreIds: [23],  
+        image_url: "assest/images/default_4.png" 
       }
       4: {
         id: 4,
@@ -46,6 +49,7 @@
         userId: 3, 
         myListVideoIds: [],
         recommendedGenreIds: [22, 30, 8, 13],
+        image_url: "https://imgur.com/gallery/0OQpwYk"
       }
       15: {
         id: 4,
@@ -53,6 +57,7 @@
         userId: 3, 
         myListVideoIds: [20, 21],
         recommendedGenreIds: [21, 30, 22], 
+        image_url: "assest/images/default_3.png" 
       },
     },
     videos: {

@@ -21,6 +21,7 @@
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`user_id`| integer | not null, indexed|
+|`image_url`| string| not null|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
