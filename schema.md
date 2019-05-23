@@ -60,7 +60,7 @@
 
 * `trailer_id` references `vidoes`
 * index on `trailer_id, unique: true`
-* `type` is either `show` or `movie`
+* `type` is either `"show"`, `"trailer"`, or `"movie"`
 
 ## **`ratings`**
 
