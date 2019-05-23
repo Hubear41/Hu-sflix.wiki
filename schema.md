@@ -1,5 +1,7 @@
 # Database Schema 
 
+[Schema Diagram](https://dbdiagram.io/d/5ce6cfbe1f6a891a6a656daa)
+
 ## **`users`**
 
 | column name  | data type   | details   |
