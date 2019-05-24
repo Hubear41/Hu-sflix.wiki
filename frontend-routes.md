@@ -10,13 +10,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/`
 + `/login`
-  + `SessionForm`
+  + `SessionFormComponent`
 + `/signup`
-  + `UserForm`
-+ `/home`
-  + `VideoIndex`
-    + `VideoIndexItem`
-    + `VideoDetails`
+  + `UserFormComponent`
++ `/browse`
+  + `VideoIndex/component`
+    + `VideoIndexItemComponent`
+    + `VideoDetailsComponent`
   + `ContinueWatchingIndex`
   + `RecommendationIndex`
 + `/users/:userId/profiles`
