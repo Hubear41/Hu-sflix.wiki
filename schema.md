@@ -29,7 +29,7 @@
 | `modified_at` | datetime |not null |
 
 * index on `user_id`
-* index on `[:user_id, name], unique: true`
+* index on `[user_id, name], unique: true`
 
 ## **`mylist_videos`**
 
