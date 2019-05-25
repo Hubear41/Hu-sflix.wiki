@@ -16,6 +16,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `VideoGalleryIndex`
     + `VideoRows`
       + `VideoRowItem`
++ `/profiles/manage`
+  + `ProfilesIndex`
+    + `ProfileComponent`
 + `/browse/genre/:genre_id`
   + `GenreIndex`
     + `VideoRows`
