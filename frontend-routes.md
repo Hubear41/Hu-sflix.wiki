@@ -16,6 +16,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `VideoGalleryIndex`
     + `VideoRows`
       + `VideoRowItem`
++ `/watch/:show_id/:video_id`
+  + `VideoShow`
 + `/profiles/manage`
   + `ProfilesIndex`
     + `ProfileComponent`
@@ -27,6 +29,3 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SearchIndex`
     + `VideoRows`
       + `VideoRowItem`
-+ `/watch/:show_id/:video_id`
-  + `VideoShow`
-
