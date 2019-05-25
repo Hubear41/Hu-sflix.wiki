@@ -50,11 +50,13 @@
 |:---|:---:|:---|
 |`profile_id`| integer| not null, indexed|
 |`video_id`|integer|not null, indexed|
+|`last_watched_time`| integer | not null |
 |`created_at`|datatime| not null| 
 | `modified_at` | datetime |not null | 
 
 * index on `profile_id`
 * index on `video_id`
+* `last_watched_time` is in seconds
 
 ## **`videos`**
 
@@ -62,89 +64,56 @@
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`video_url`| string | not null, unique |
-|`series_id`| integer | |
-|`movies_id`| integer | |
+|`show_id`| integer | not null, indexed |
+|`name`| string| not null |
+|`description` | string | not null |
+|`type`| string | not null |
 |`runtime`| datetime | not null|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
-* index on `series_id`
-* index on `movies_id`
+* index on `show_id`
+* `type` is either `PREVIEW`, `FILM`, or `EPISODIC`
 
-## **`movies`** 
+## **`shows`** 
 |column name| data type | details |
 |:---| :---: | :--- |
 |`id`| integer | not null, primary key|
-|`trailer_id`| integer |indexed, unique |
 |`poster_url`|string| not null |
-|`maturity rating` |string|  |
-|`last_timestamp`|string| not null|
 |`title`|string|not null|
-|`description` | string | | 
 |`director`| string |  |
+|`tagline`| string| not null|
 |`year` | integer | |
+|`maturity rating` |string|  |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
-*  index on `trailer_id`
-
-## **`series`** 
-|column name| data type | details |
-|:---| :---: | :--- |
-|`id`| integer | not null, primary key|
-|`trailer_id`| integer |indexed, unique|
-|`poster_url`|string| not null |
-|`maturity rating` |string|  |
-|`last_timestamp`|string| not null|
-|`title`|string|not null|
-|`description` | string | | 
-|`director`| string |  |
-|`year` | integer | |
-|`episode_titles`| array | |
-| `created_at` | datetime | not null |
-| `modified_at` | datetime |not null |
-
-*  index on `trailer_id`
-
-## **`ratings`**
+## **`likes`**
 
 |column name |data type | details |
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`profile_id`| integer | not null, indexed |
-|`video_id` | integer | not null, indexed |
+|`show_id` | integer | not null, indexed |
 |`rating` | integer | not null |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
-* index on `account_id`
-* index on `video_id`
-* index on `[:account_id, :video_id], unique: true`
+* index on `profile_id`
+* index on `show_id`
+* index on `[:profile_id, show_id], unique: true`
 
-## **`movie_genres`**
+## **`show_genres`**
 
 |column name |data type | details |
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
-|`movie_id`| integer | not null, indexed |
+|`show_id`| integer | not null, indexed |
 |`genre_id`| integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
 * index on `movie_id`
-* index on `genre_id`
-
-## **`series_genres`**
-
-|column name |data type | details |
-|:---|:---:|:---|
-|`id`| integer | not null, primary key|
-|`series_id`| integer | not null, indexed |
-|`genre_id`| integer | not null, indexed |
-| `created_at` | datetime | not null |
-| `modified_at` | datetime |not null |
-
-* index on `series_id`
 * index on `genre_id`
 
 ## **`genre`**
@@ -164,36 +133,10 @@
 |:---|:---:|:---|
 |`id`| integer | not null, primary key|
 |`genre_id`| integer |not null, indexed |
-|`account_id` | integer | not null, indexed |
+|`profile_id` | integer | not null, indexed |
 | `num_views` | integer |not null|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
 * index on `genre_id`
-* index on `account_id`
-
-## **`movie_genres`**
-
-|column name |data type | details |
-|:---|:---:|:---|
-|`id`| integer | not null, primary key|
-|`genre_id` | integer |not null, indexed |
-|`movie_id` |integer |not null, indexed|
-| `created_at` | datetime | not null |
-| `modified_at` | datetime |not null |
-
-* index on `genre_id`
-* index on `movie_id`
-
-## **`series_genres`**
-
-|column name |data type | details |
-|:---|:---:|:---|
-|`id`| integer | not null, primary key|
-|`genre_id` | integer |not null, indexed |
-|`series_id` |integer |not null, indexed|
-| `created_at` | datetime | not null |
-| `modified_at` | datetime |not null |
-
-* index on `genre_id`
-* index on `series_id`
+* index on `profile_id`
