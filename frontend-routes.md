@@ -8,24 +8,22 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-+ `/`
 + `/login`
-  + `SessionFormComponent`
+  + `SessionForm`
 + `/signup`
-  + `UserFormComponent`
+  + `UserForm`
 + `/browse`
-  + `VideoIndex/component`
-    + `VideoIndexItemComponent`
-    + `VideoDetailsComponent`
-  + `ContinueWatchingIndex`
-  + `RecommendationIndex`
-+ `/users/:userId/profiles`
-  + `ProfileIndex`
-     + `ProfileForm`
-+ `/movie/:movie_id`
-  + `MovieShow`
-  + `MovieDetails`
-+ `/series/:series_id`
-  + `SeriesShow`
-  + `SeriesItemIndex`
-  + `SeriesDetails`
+  + `VideoGalleryIndex`
+    + `VideoRows`
+      + `VideoRowItem`
++ `/browse/genre/:genre_id
+  + `GenreIndex`
+    + `VideoRows`
+      + `VideoRowItem`
++ `/search
+  + `SearchIndex`
+    + `VideoRows`
+      + `VideoRowItem`
++ `/watch/:show_id/:video_id
+  + `VideoShow`
+
