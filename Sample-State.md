@@ -68,74 +68,74 @@
     videos: {
       10: {
         id: 10,
-        series_id: null,
-        movie_id: null,
+        show_id: 20,
         video_url: "https://Zimeo.com/14409336",
-        trailer_id: 11,
-        type: "movie",
+        director: "Nelicia Low",
+        name: "Freeze Trailer",
+        description: "Freeze Trailer",
         runtime: "00:10:20",
+        type: "PREVIEW",
       },
       11: {
         id: 11,
-        series_id: null,
-        movie_id: 20,
+        show_id: 20,
         video_url: "https://vimeo.com/150537147",
-        trailer_id: null,
-        type: "movie",
-        runtime: "00:02:20"
+        director: "Nelicia Low",
+        name: "Freeze"
+        description: "We all do terrible things when we think that no one is watching. When her distant husband cannot give her the love she desires, the lonely and insecure Hui will do anything to feel loved. Caught in an unusual love triangle with her autistic brother, Hui has found a constant source of comfort.",
+        runtime: "00:02:20",
+        type: "FILM",
       },
       20: {
-        id: 20
-        series_id: 11,
-        movie_id: null,
+        id: 20,
+        show_id: 11,
         video_url: "https://www.youtube.com/watch?v=pPkfq-Sasps&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=1",
-        runtime: "00:08:34"
+        director: "Mochi Productions",
+        name: "Son and the Art of Dating Episode 1",
+        description: "Son tries to study",
+        runtime: "00:08:34",
+        type: "EPISODIC",
       },
       21: {
         id: 21,
-        series_id: 11,
-        movie_id: null,
+        show_id: 11,
         video_url: "https://www.youtube.com/watch?v=c9s4Bv25cww&list=PLmOG9H4UaJmuRRp2AAYwOQ7fOkkYwU_G-&index=2",
-        trailer_id: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
-        runtime: "00:10:34"
+        director: "Mochi Productions",
+        name: "Sun and the Art of Dating Epsiode 2",
+        description: "Sun does his homework.",
+        runtime: "00:10:34",
+        type: "EPISODIC",
       },
 
       30: {
         id: 30,
-        series_id: null,
-        movie_id: null,
+        show_id: 31,
         video_url: "https://www.youtube.com/watch?v=hkxdJdpgcaI",
-        trailer_id: 11,
-        type: "movie",
-        runtime: "00:10:20",
+        director: "Mochi Productions",
+        name: "Sun and the Art of Dating Trailer",
+        description: "Sun and the Art of Dating Trailer",
+        runtime: "00:01:20",
+        type: "PREVIEW",
       }
     },
-    movies: {
+    shows: {
       20: {
         id: 20,
-        trailer_id: 11,
         title: "Freeze"
-        director: "Nelicia Low",
-        description: "We all do terrible things when we think that no one is watching. When her distant husband cannot give her the love she desires, the lonely and insecure Hui will do anything to feel loved. Caught in an unusual love triangle with her autistic brother, Hui has found a constant source of comfort."
+        tagline: "We all do terrible things when we think that no one is watching.",
         year: 2016,
-        averageRating: 5.0,
-        genreIds: [30, 11, 23],
-        totalViewCount: 1003,
+        total_likes: 594,
+        genre_ids: [30, 11, 23],
+        total_view_count: 1003,
       },
-    series: {
       11: {
         id: 11,
         title: "Sun and the Art of Dating",
-        trailer_id: 30,
-        type: "show",
-        last_timestamp: "08:32:05",
-        director: "Mochi Productions',
-        description: "Sun does his homework. "
+        tagline: "Learn dating from Sun as he tries to navigate the halls and corridors of love.",
         year: 2012,
-        averageRating: 3.0
-        genreIds: [13, 8, 23],
-        episodeTitles: ["ep 1", "ep 2"]
-        totalViewCount: 394120,
+        total_likes: 331205,
+        genre_ids: [13, 8, 23],
+        total_view_count: 394120,
       }
     }
     genres: {
@@ -166,7 +166,7 @@
     },
   },
   ui: {
-    to_be: "continued",
+    to_be: "watching",
   },
   errors: {
     login: ["Incorrect username/password combination"],
