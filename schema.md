@@ -101,7 +101,7 @@
 
 * index on `profile_id`
 * index on `show_id`
-* index on `[:profile_id, show_id], unique: true`
+* index on `[profile_id, show_id], unique: true`
 
 ## **`show_genres`**
 
