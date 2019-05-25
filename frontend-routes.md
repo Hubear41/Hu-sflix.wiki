@@ -16,14 +16,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `VideoGalleryIndex`
     + `VideoRows`
       + `VideoRowItem`
-+ `/browse/genre/:genre_id
++ `/browse/genre/:genre_id`
   + `GenreIndex`
     + `VideoRows`
       + `VideoRowItem`
-+ `/search
++ `/search`
   + `SearchIndex`
     + `VideoRows`
       + `VideoRowItem`
-+ `/watch/:show_id/:video_id
++ `/watch/:show_id/:video_id`
   + `VideoShow`
 
