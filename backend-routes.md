@@ -26,6 +26,7 @@
 
 ### `shows`
 + `GET /api/shows/:show_id` - gets show information and other episodes if they exist
++ `GET /api/shows` - get all show information
 
 ### `likes`
 + `POST /api/shows/:show_id/likes` - add a like
