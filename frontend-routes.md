@@ -15,9 +15,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/signup`
   + `UserForm`
 + `/browse`
-  + `VideoGalleryIndex`
-    + `VideoRows`
-      + `VideoRowItem`
+  + `ShowGalleryIndex`
+    + `ShowRows`
+      + `ShowRowItem`
 + `/watch/:show_id/:video_id`
   + `VideoShow`
 + `/profiles/manage`
@@ -25,9 +25,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `ProfileComponent`
 + `/browse/genre/:genre_id`
   + `GenreIndex`
-    + `VideoRows`
-      + `VideoRowItem`
+    + `ShowRows`
+      + `ShowRowItem`
 + `/search`
   + `SearchIndex`
-    + `VideoRows`
-      + `VideoRowItem`
+    + `ShowRows`
+      + `ShowRowItem`
