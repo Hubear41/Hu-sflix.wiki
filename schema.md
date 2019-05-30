@@ -86,6 +86,7 @@
 |`tagline`| string| not null|
 |`year` | integer | |
 |`maturity rating` |string|  |
+|'view_count'| integer| not null |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
