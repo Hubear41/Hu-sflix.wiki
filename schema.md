@@ -68,7 +68,8 @@
 |`name`| string| not null |
 |`description` | string | not null |
 |`type`| string | not null |
-|`runtime`| datetime | not null|
+|`runtime`| integer | not null|
+|`credits_time`| integer | not null|
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
@@ -81,7 +82,7 @@
 |`id`| integer | not null, primary key|
 |`poster_url`|string| not null |
 |`title`|string|not null|
-|`director`| string |  |
+|`director`| string | not null |
 |`tagline`| string| not null|
 |`year` | integer | |
 |`maturity rating` |string|  |
