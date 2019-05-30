@@ -74,7 +74,7 @@
 | `modified_at` | datetime |not null |
 
 * index on `show_id`
-* `type` is either `PREVIEW`, `FILM`, or `EPISODIC`
+* `type` is either `PREVIEW`, `FILM`, or `EPISODE`
 
 ## **`shows`** 
 |column name| data type | details |
