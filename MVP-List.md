@@ -7,7 +7,7 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 ### 2. New account creation, login, and guest/demo login (05/29/19, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use any features without logging in except for movie/series show page
+* Users can't use any features without logging in
 
 ### 3. Display Videos (05/31/19, 2 days)
 * Users can view videos 
