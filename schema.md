@@ -87,8 +87,11 @@
 |`year` | integer | |
 |`maturity rating` |string|  |
 |`view_count`| integer| not null |
+|`type`| string| not null |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
+
+* `type` is either `FEATURE` or `EPISODIC`
 
 ## **`likes`**
 
