@@ -11,7 +11,7 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 
 ### 3. Display Videos (05/31/19, 2 days)
 * Users can view videos 
-* Videos index page will show videos in rows (will be )
+* Videos index page will show videos in rows
 * Videos can play with minimal noticeable buffering
 * Videos in a series will autoplay the following video after a timer
 
