@@ -29,7 +29,7 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 
 ### Bonus 1. Profile and Accounts (06/03/19, 1 day)
 * Users can have multiple accounts (limit 2)
-* Accounts have separate MyLists, recommendations, and star ratings
+* Accounts have separate MyLists, recommendations, and likes
 
 ### Bonus 2. Recommendations (06/05/19, 2 day)
 * Users/accounts have a recommended video list based on most watched genres
@@ -38,7 +38,8 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 * Users can rate a video with 1 through 5 stars 
 
 ### Bonus 4. Video Preview (06/05/19, 1 day)
-* Videos will play trailer on hover
+* Videos will play preview on hover
+* Clicking the preview will drop a larger preview with more details
 
 ### Bonus 5. Notifications and Recently Added (06/06/19, 1 day)
 * Recently Added shows the most recent videos
