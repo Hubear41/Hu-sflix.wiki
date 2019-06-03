@@ -70,7 +70,7 @@
 |`description` | string | not null |
 |`type`| string | not null |
 |`runtime`| integer | not null|
-|`credits_time`| integer | not null|
+|`credits_time`| integer | |
 | `created_at` | datetime | not null |
 | `modified_at` | datetime |not null |
 
