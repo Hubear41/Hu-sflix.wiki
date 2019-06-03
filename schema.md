@@ -65,6 +65,7 @@
 |`id`| integer | not null, primary key|
 |`video_url`| string | not null, unique |
 |`show_id`| integer | not null, indexed |
+|`episode_num`| integer | |
 |`name`| string| not null |
 |`description` | string | not null |
 |`type`| string | not null |
