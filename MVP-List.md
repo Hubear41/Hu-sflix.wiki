@@ -9,11 +9,10 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 * Users can use a demo login to try the site
 * Users can't use any features without logging in
 
-### 3. Display Videos (05/31/19, 2 days)
-* Users can view videos 
+### 3. Display Videos (05/31/19, 4 days)
+* Users can view videos when logged in
 * Videos index page will show videos in rows
-* Videos can play with minimal noticeable buffering
-* Videos in a series will autoplay the following video after a timer
+* Videos can be controlled with custom controls (play/pause, jump back/forward 10 seconds, audio levels, and full screen) 
 
 ### 4. Genres (06/01/19, 1 day)
 * Videos can have many genre tags
@@ -35,13 +34,14 @@ Hu'sflix, a Netflix clone, is an internet service that provides streaming movies
 * Users/accounts have a recommended video list based on most watched genres
 
 ### Bonus 3. Rating (06/05/19, 1 day)
-* Users can rate a video with 1 through 5 stars 
+* Users can give shows a `thumbs up` or `thumbs down` on the show index rows
 
 ### Bonus 4. Video Preview (06/05/19, 1 day)
-* Videos will play preview on hover
+* Videos will play a preview on hover
 * Clicking the preview will drop a larger preview with more details
 
 ### Bonus 5. Notifications and Recently Added (06/06/19, 1 day)
-* Recently Added shows the most recent videos
-* Notifications inform users about new videos
-* Notifications have a badge that shows how many notifications haven't been checked
+* Create a `Recently Added` genre for newly added shows
+* Create a header for recently added shows
+* Notifications inform users about new shows
+* Notifications have a badge that shows how many notifications haven't been viewed
